@@ -9,7 +9,7 @@ interface FooterProps {
 const excludedPaths = [
   '/blog', '/pricing', '/about', '/contact', '/help',
   '/login', '/dashboard', '/admin', '/checkout',
-  '/status', '/privacy', '/terms', '/refund',
+  '/status', '/privacy', '/terms', '/refund', '/apps/subscriptions',
 ];
 
 const linkWithLocale = (locale: string, path: string) => {
