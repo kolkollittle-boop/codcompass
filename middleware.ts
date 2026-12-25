@@ -7,6 +7,7 @@ const defaultLocale = 'en';
 const excludedPaths = [
   '/favicon.ico',
   '/robots.txt',
+  '/app-ads.txt',
   '/sitemap.xml',
   '/logo.png',
   '/api/',
