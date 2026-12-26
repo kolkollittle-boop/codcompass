@@ -15,7 +15,7 @@ export default function Page() {
       <header>
         <a className="brand" href="https://codcompass.com"><span className="mark">C</span>CodCompass</a>
         <h1>Privacy Policy</h1>
-        <p className="updated">Last updated: December 24, 2026</p>
+        <p className="updated">Last updated: December 25, 2026</p>
     <p>CodCompass is a subscription tracker for iPhone. It is built so you do not need an account, do not connect a bank, and never upload your bills. This policy explains exactly what stays on your device, what is processed by Apple or Google, and what choices you have.</p>
       </header>
       <section>
@@ -26,7 +26,7 @@ export default function Page() {
       <section>
         <h2><span className="num">2.</span>Information stored on your device</h2>
         <p>The following information is created and kept locally by the app:</p>
-        <ul><li>Subscriptions you add or import: service name, price, billing cycle, category, dates, status and notes.</li><li>Cancellation progress: the step you are on, whether a request was sent, and any failure note you enter.</li><li>Import results: text recognised from screenshots, PDFs, CSV files or pasted text is processed on the device and only the subscriptions you confirm are saved.</li><li>Settings: reminder preferences, calendar switch, widget snapshot and free-plan usage counters.</li><li>Purchase state: whether Pro, Remove Ads or email credits are active, as reported by the App Store on this device.</li></ul>
+        <ul><li>Subscriptions you add or import: service name, price, billing cycle, category, dates, status and notes.</li><li>Cancellation progress: the step you are on, whether a request was sent, and any failure note you enter.</li><li>Import results: text recognised from screenshots, PDFs, CSV files or pasted text is processed on the device and only the subscriptions you confirm are saved.</li><li>Settings: reminder preferences, calendar switch, widget snapshot and free-plan usage counters.</li><li>Purchase state: whether Pro or Remove Ads is active, as reported by the App Store on this device.</li></ul>
       </section>
       <section>
         <h2><span className="num">3.</span>Imports and on-device processing</h2>
@@ -43,7 +43,7 @@ export default function Page() {
       </section>
       <section>
         <h2><span className="num">6.</span>Purchases</h2>
-        <p>Subscriptions (weekly, monthly, yearly), Lifetime, Remove Ads and cancellation email credits are sold through Apple's In-App Purchase system. Apple processes the payment and provides us with anonymous sales reports; we never receive your card details or Apple ID. CodCompass reads your purchase status from StoreKit on the device to unlock features and to restore purchases.</p>
+        <p>Subscriptions (weekly, monthly, yearly), Lifetime and Remove Ads are sold through Apple's In-App Purchase system. Apple processes the payment and provides us with anonymous sales reports; we never receive your card details or Apple ID. CodCompass reads your purchase status from StoreKit on the device to unlock features and to restore purchases.</p>
         <p>Apple's handling of purchase data is described in Apple's Privacy Policy at <a href="https://www.apple.com/privacy/">apple.com/privacy</a>.</p>
       </section>
       <section>

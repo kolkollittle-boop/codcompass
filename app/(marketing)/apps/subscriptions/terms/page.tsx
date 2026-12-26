@@ -15,7 +15,7 @@ export default function Page() {
       <header>
         <a className="brand" href="https://codcompass.com"><span className="mark">C</span>CodCompass</a>
         <h1>Terms of Use</h1>
-        <p className="updated">Last updated: December 23, 2026</p>
+        <p className="updated">Last updated: December 25, 2026</p>
     <p>These terms govern your use of CodCompass for iPhone. By using the app you agree to them. If you use the app through the App Store, Apple's standard Licensed Application End User License Agreement also applies.</p>
       </header>
       <section>
@@ -24,7 +24,7 @@ export default function Page() {
       </section>
       <section>
         <h2><span className="num">2.</span>We do not cancel subscriptions for you</h2>
-        <p>CodCompass is a tracking and guidance tool. It shows you where to go and what to tap, and it keeps track of your progress. It does not sign in to your accounts, contact services on your behalf or cancel anything for you. A cancellation is only complete once the service confirms it to you. Cancellation email credits, where available, generate a request that you review and send yourself.</p>
+        <p>CodCompass is a tracking and guidance tool. It shows you where to go and what to tap, and it keeps track of your progress. It does not sign in to your accounts, contact services on your behalf or cancel anything for you. A cancellation is only complete once the service confirms it to you. The cancellation email template only drafts a request that you review and send yourself.</p>
       </section>
       <section>
         <h2><span className="num">3.</span>Information may change</h2>
@@ -33,8 +33,8 @@ export default function Page() {
       </section>
       <section>
         <h2><span className="num">4.</span>Subscriptions, trials and billing</h2>
-        <p>Pro is available as a weekly, monthly or yearly auto-renewable subscription, or as a one-time Lifetime purchase. The yearly plan includes a 7-day free trial for eligible new subscribers. Remove Ads and cancellation email credits are one-time purchases.</p>
-        <p>Payment is charged to your Apple ID at confirmation of purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. You can manage or cancel in iPhone Settings → Apple ID → Subscriptions or with the Manage subscription link in the app. Prices shown in the app come from the App Store and may vary by region and taxes.</p>
+        <p>Pro is available as a weekly, monthly or yearly auto-renewable subscription, or as a one-time Lifetime purchase. A trial applies only if Apple shows it before you confirm. Check the offer duration and first billing date there. Remove Ads is a one-time purchase.</p>
+        <p>Apple charges your account at confirmation or after an applicable free trial. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. You can manage or cancel in iPhone Settings → Apple ID → Subscriptions or with the Manage subscription link in the app. Prices shown in the app come from the App Store and may vary by region and taxes.</p>
       </section>
       <section>
         <h2><span className="num">5.</span>Refunds</h2>

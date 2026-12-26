@@ -15,7 +15,7 @@ export default function Page() {
       <header>
         <a className="brand" href="https://codcompass.com"><span className="mark">C</span>CodCompass</a>
         <h1>Support</h1>
-        <p className="updated">Last updated: December 24, 2026</p>
+        <p className="updated">Last updated: December 25, 2026</p>
     <p>CodCompass is a subscription tracker for iPhone. If something is not working, or you have a question about your purchase or your data, start here — and email us if you still need help.</p>
       </header>
       <section>
@@ -25,7 +25,7 @@ export default function Page() {
       <section>
         <h2>Manage or cancel your CodCompass subscription</h2>
         <p>CodCompass Pro is billed by Apple, so cancellations are handled in iOS Settings: open <strong>Settings → [your name] → Subscriptions</strong>, select CodCompass, then tap <strong>Cancel Subscription</strong> (or turn off auto-renewal). You keep Pro until the end of the period you already paid for.</p>
-        <p>Delete the app does not cancel a subscription. If you started a 7-day free trial on the yearly plan, cancel at least 24 hours before the trial ends to avoid being charged.</p>
+        <p>Deleting the app does not cancel a subscription. If you started a 7-day free trial on the yearly plan, cancel at least 24 hours before the trial ends to avoid being charged.</p>
       </section>
       <section>
         <h2>Restore purchases</h2>
