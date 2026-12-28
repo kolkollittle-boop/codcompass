@@ -19,6 +19,7 @@ const excludedPaths = [
   '/smartexpense-privacy',
   '/apps/subscriptions',
   '/apps/claimwatch',
+  '/apps/profiber',
   '/refund',
   '/checkout',
   '/pricing',
