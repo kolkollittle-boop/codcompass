@@ -20,6 +20,7 @@ const excludedPaths = [
   '/apps/subscriptions',
   '/apps/claimwatch',
   '/apps/profiber',
+  '/apps/smartexpensetracker',
   '/refund',
   '/checkout',
   '/pricing',
